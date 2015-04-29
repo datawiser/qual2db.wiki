@@ -1,25 +1,12 @@
 _insert logo here_
 #qual2db
 
-##What is qual2db
-Python tool that puts Qualtrics survey data into a multi-table relational database (Surveys, Questions, Choices, Answers, Respondents, Responses). Designed to replicate the useful data structure provided by the Inquisite survey system.
+##What is qual2db?
+qual2db is a python tool that transforms Qualtrics survey data into a multi-table relational database (Surveys, Questions, Choices, Answers, Respondents, Responses) and uploads it into a database. 
 
 ##What qual2db is for
-sdfasdf
-asdfa
-asdfasdf
-asdfasdf
-asdfasd
-fasdf
-asd
-fas
-df
-asd
-fa
-sdf
-aasdfasdf
-asdfa
-sdf
+qual2db was designed to replicate the useful data structure provided by the Inquisite survey system.
+
 ## Who is qual2db designed for?
 
 ## How does qual2db work?
