@@ -1,0 +1,1 @@
+qualInterace object
