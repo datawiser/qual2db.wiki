@@ -46,7 +46,7 @@ qual2db is very easy to install. It was deliberately designed to only use built-
 * The python-MySQL ODBC connector
 
 ## Installation 
-At this point the best way to use qual2db is to download the code, unzip it somewhere in your workspace and then write scripts that import it as qual2db.
+At this point the best way to use qual2db is to download the code, unzip it somewhere in your workspace and then write scripts in the same directory of the folder that import it as qual2db.
 
 ## Configuration
 Once you have downloaded
