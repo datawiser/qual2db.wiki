@@ -1,6 +1,8 @@
 [_insert logo here_]
 
 ## Table of Contents
+1. [Background](#background)
+1. 
 
 # Background
 ##What is qual2db?
