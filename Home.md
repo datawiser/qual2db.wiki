@@ -73,5 +73,6 @@ Once you have downloaded and unzipped the code you must enter your credentials i
 To set up the MySQL table structure write and run a script like this:
 ```python
 import qual2db
+
 qual2db.sqlInterface.configure_db()
 ```    
