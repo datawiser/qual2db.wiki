@@ -24,8 +24,7 @@ Need to share data across your research team? Using qual2db's master RDB means t
 qual2db's RDB structure allows you to create powerful stacked queries for analysis and visualization. It is also easy to perform cross-survey analysis, since all your survey data is in the same place and the same format.
 
 ## How does qual2db work?
-qual2db is an object-based python package. The sqlInferface and the qualInterface objects are used by the central survey object to process data between Qualtrics and a SQL database.
-
+qual2db is composed of three python-objects (or classes). The sqlInferface object and the qualInterface object communicate with a SQL database and the Qualtrics API respectively. The survey object uses both these objects to transfer and process data between systems.
 ```
 qual2db/
          __init__.py
