@@ -7,7 +7,7 @@ qual2db is a python package that transforms Qualtrics survey data into a multi-t
 ##What is qual2db for?
 qual2db was created by the [Center for Social Research](http://www.calvin.edu/admin/csr/) at Calvin College to replace the useful multi-table data structure formally provided by the Inquisite survey system. 
 
-* Sharing data is easy because all queries and analysis can point to one dataset simultaneously
+* **Sharing data is easy** because all queries and analysis can point to one dataset simultaneously
 
 * Powerful
 * Archiving data
