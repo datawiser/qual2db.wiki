@@ -49,4 +49,4 @@ qual2db is very easy to install. It was deliberately designed to only use built-
 At this point the best way to use qual2db is to download the code, unzip it somewhere in your workspace and then write scripts in the same directory of the folder that import it as qual2db.
 
 ## Configuration
-Once you have downloaded
+Once you have downloaded and unzipped the code you must enter your credentials into the configuration file (config.ini).
