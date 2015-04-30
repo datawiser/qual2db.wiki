@@ -1,5 +1,7 @@
 [_insert logo here_]
 
+## Table of Contents
+
 ##What is qual2db?
 qual2db is an object-based python package that transforms Qualtrics survey data into a multiple tables (Surveys, Blocks, Questions, Choices, Answers, Respondents, Responses) and uploads it into a relational database. 
 
