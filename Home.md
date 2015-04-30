@@ -8,7 +8,7 @@ qual2db was created by the [Center for Social Research](http://www.calvin.edu/ad
 
 ##Why is qual2db useful?
 
-**Tidy**
+**A tidy archive**
 
 Have a lot of survey data? qual2db lets you stop worrying about spreadsheets, SPSS files, and folder paths, because all your survey data can be stored in one place in a standard format.
 
@@ -16,7 +16,8 @@ Have a lot of survey data? qual2db lets you stop worrying about spreadsheets, SP
 
 Need to share data across your research team? Using qual2db's master RDB means that everyone's reporting and analysis tools can point to one raw master dataset simultaneously.
 
-* Archiving data
-* Cross survey
+**Powerful queries**
+
+qual2db's RDB structure allows you to create powerful stacked queries for analysis and visualization. It is also easy to perform cross-survey analysis, since all your survey data is in the same place and the same format.
 
 ## How does qual2db work?
