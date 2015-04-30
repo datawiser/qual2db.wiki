@@ -24,5 +24,11 @@ qual2db's RDB structure allows you to create powerful stacked queries for analys
 qual2db cons
 
 ```
-test
+qual2db/
+         __init__.py
+         config.ini
+         config.py
+         qualInterface.py
+         sqlInterface.py
+         survey.py
 ```
