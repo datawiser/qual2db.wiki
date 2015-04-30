@@ -35,5 +35,4 @@ qual2db/
          sqlInterface.py
          survey.py
 ```
-# Supported Features
 # Installation & Configuration
