@@ -69,4 +69,9 @@ Once you have downloaded and unzipped the code you must enter your credentials i
 | sqlHost       | Database server url
 | sqlDB         | The database where the qual2db tables will be stored   
 
-##Setting up MySQL tables    
+##Setting up MySQL tables
+To set up the MySQL table structure write and run a script like this:
+```python
+import qual2db
+qual2db.sqlInterface.configure_db()
+```    
