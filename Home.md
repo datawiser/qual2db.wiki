@@ -10,6 +10,7 @@ qual2db is an object-based python package that transforms Qualtrics survey data 
 qual2db was created by the [Center for Social Research](http://www.calvin.edu/admin/csr/) (CSR) at Calvin College to replace the useful relational database structure formerly provided by the Inquisite survey system.
 
 ##Why is qual2db useful?
+There are many advantages to using a RDB for storing and managing survey data. A few of the biggest are:
 
 **A tidy archive**
 
