@@ -10,7 +10,7 @@ qual2db was created by the [Center for Social Research](http://www.calvin.edu/ad
 ##Why is qual2db useful?
 
 * **Sharing data is easy** because all reporting and analysis tools can point to one dataset simultaneously
-* Powerful
+* **Create powerful queries**
 * Archiving data
 * Cross survey
 
