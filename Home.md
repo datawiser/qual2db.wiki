@@ -9,8 +9,6 @@ qual2db was built by the Center for Social Research at Calvin College to replace
 
 * Sharing data is easy and and multiple queries can 
 
-> This is a test
-
 * Powerful
 * Archiving data
 * Cross survey
