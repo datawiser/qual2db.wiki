@@ -9,8 +9,8 @@ qual2db was built by the Center for Social Research at Calvin College to replace
 
 ## Who is qual2db designed for?
 
-*Sharing data and Teamwork
-*Archiving data
-*Cross survey
+* Sharing data and Teamwork
+* Archiving data
+* Cross survey
 
 ## How does qual2db work?
