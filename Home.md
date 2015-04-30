@@ -1,4 +1,4 @@
-_insert logo here_
+[_insert logo here_]
 #qual2db
 
 ##What is qual2db?
