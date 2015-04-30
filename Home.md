@@ -50,3 +50,10 @@ At this point the best way to use qual2db is to download the code, unzip it some
 
 ## Configuration
 Once you have downloaded and unzipped the code you must enter your credentials into the configuration file (config.ini).
+
+###Qualtrics Credentials
+| Credential    | Description   
+| ------------- | ------------- 
+| basurl        | You can leave this as the default: https://survey.qualtrics.com/WRAPI/ControlPanel/api.php?
+| col 2 is      | centered      
+| zebra stripes | are neat      
