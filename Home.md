@@ -1,6 +1,6 @@
 [_insert logo here_]
 
-## Table of Contents
+# Table of Contents
 1. [Background](#background)
 1. [Installation & Configuration](#installation--configuration)
 
