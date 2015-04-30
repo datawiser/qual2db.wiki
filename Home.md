@@ -9,7 +9,7 @@ qual2db was created by the [Center for Social Research](http://www.calvin.edu/ad
 
 CSR uses the RDB created 
 
-##What problem does qual2db solve?
+##What problems does qual2db solve?
 
 * **Sharing data is easy** because all reporting and analysis tools can point to one dataset simultaneously
 * Powerful
