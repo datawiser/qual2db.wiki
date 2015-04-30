@@ -43,7 +43,7 @@ qual2db is very easy to install. It was deliberately designed to only use built-
 * Python 2.7 
 * A Qualtrics account with API access
 * A MySQL database
-* The python-MySQL ODBC connector
+* [The python-MySQL ODBC connector for Python 2.7](https://dev.mysql.com/downloads/connector/python/)
 
 ## Installation 
 At this point the best way to use qual2db is to download the code, unzip it somewhere in your workspace and then write scripts in the same directory of the folder that import it as qual2db.
