@@ -2,8 +2,7 @@
 ```python
 
 import qual2db
-
-qual2db.qualInterface
+qualInt = qual2db.qualInterface()
 
 ```
 
