@@ -37,7 +37,10 @@ qual2db/
          survey.py
 ```
 # Installation & Configuration
+qual2db is very easy to install. It was deliberately designed to only use built-in Python modules so no additional packages need to be installed.
+
 ## Requirements
+* Python 2.7 
 * A Qualtrics account with API access
 * A MySQL database
 * The python-MySQL ODBC connector
