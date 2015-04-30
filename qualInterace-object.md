@@ -7,5 +7,7 @@ qualInt = qual2db.qualInterface()
 ```
 
 ## Functions
-
 ### getData()
+```python
+qualInt.getData()
+```
