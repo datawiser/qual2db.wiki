@@ -54,6 +54,15 @@ Once you have downloaded and unzipped the code you must enter your credentials i
 ###Qualtrics Credentials
 | Credential    | Description   
 | ------------- | ------------- 
-| basurl        | You can leave this as the default: https://survey.qualtrics.com/WRAPI/ControlPanel/api.php?
-| col 2 is      | centered      
-| zebra stripes | are neat      
+| basurl        | Leave this as the default: https://survey.qualtrics.com/WRAPI/ControlPanel/api.php?
+| User          | The Qualtrics username of an account with API access    
+| Password      | The account password
+| Version       | The API version. Leave this as the default: 2.3.
+
+###MySQL Credentials
+| Credential    | Description   
+| ------------- | ------------- 
+| sqlUser       | MySQL username with read/write privileges 
+| sqlPassword   | MySQL account password    
+| sqlHost       | Database server url
+| sqlDB         | The database where the qual2db tables will be stored       
