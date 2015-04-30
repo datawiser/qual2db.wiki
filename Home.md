@@ -9,10 +9,10 @@ qual2db was designed to replicate the useful data structure provided by the Inqu
 
 ## Who is qual2db designed for?
 
-qual2db was built by the Center for Social Research at Calvin College to replace the useful data structure that was provided by Inquisite survey system. 
+qual2db was built by the Center for Social Research at Calvin College to replace the useful multi-table data structure formally provided by the Inquisite survey system. 
 
-* Better for sharing data since everyone can 
-* Archiving data
-* Cross survey
+### Sharing data and Teamwork
+### Archiving data
+### Cross survey
 
 ## How does qual2db work?
