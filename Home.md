@@ -8,9 +8,13 @@ qual2db was created by the [Center for Social Research](http://www.calvin.edu/ad
 
 ##Why is qual2db useful?
 
+**Tidy**
+
+Have a lot of survey data? qual2db lets you stop worrying about spreadsheets, SPSS files, and folder paths, because all your survey data can be stored in one place in a standard format.
+
 **Sharing data is easy** 
 
-You can stop worrying about spreadsheets and SPSS files because all your team's reporting and analysis tools can point to one master dataset simultaneously.
+because all your team's reporting and analysis tools can point to one master dataset simultaneously.
 
 * Archiving data
 * Cross survey
