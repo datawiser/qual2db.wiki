@@ -25,6 +25,8 @@ qual2db's RDB structure allows you to create powerful stacked queries for analys
 
 ## How does qual2db work?
 qual2db is composed of three python-objects (or classes). The sqlInferface object and the qualInterface object communicate with a SQL database and the Qualtrics API respectively. The survey object uses both these objects to transfer and process data between systems.
+
+See the folder structure below:
 ```
 qual2db/
          __init__.py
