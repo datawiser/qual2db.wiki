@@ -2,7 +2,7 @@
 
 ## Table of Contents
 1. [Background](#background)
-1. 
+1. [Installation & Configuration](#installation--configuration)
 
 # Background
 ##What is qual2db?
