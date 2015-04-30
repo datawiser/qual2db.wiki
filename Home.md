@@ -14,7 +14,7 @@ Have a lot of survey data? qual2db lets you stop worrying about spreadsheets, SP
 
 **Sharing data is easy** 
 
-because all your team's reporting and analysis tools can point to one master dataset simultaneously.
+Need to share data across your research team? Using qual2db's master RDB means that everyone's reporting and analysis tools can point to one raw master dataset simultaneously.
 
 * Archiving data
 * Cross survey
