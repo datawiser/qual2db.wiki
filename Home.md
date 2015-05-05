@@ -44,7 +44,7 @@ When a Qualtrics survey is brought into a MySQL database it is stored in RDB tha
 | :-------------|:------------- 
 | surveys       | information about the survey
 | blocks        | survey question blocks  
-| questions     | questions and embedded data fields with detailed information (type, selector, e.g.)
+| questions     | questions and embedded data fields with detailed information
 | choices       | question choices
 | answers       | answers options for matrix and side-by-side questions
 | respondents   | survey respondents with information
