@@ -2,7 +2,7 @@
 
 # Table of Contents
 1. [Background](#background)
-1. [Installation & Configuration](#installation--configuration)
+1. [Installation & Configuration](https://github.com/calvincsr/qual2db/wiki/Getting-Started#installation--configuration)
 
 # Background
 ##What is qual2db?
