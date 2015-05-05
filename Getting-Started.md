@@ -53,4 +53,4 @@ qual2db.sqlInterface.configure_db()
 ```
 This will create all the tables needed to store Qualtrics data. It is recommended that you designate a MySQL database for the sole purpose of holding these tables.
 
-# Basic Survey Management
+# How to manage surveys
