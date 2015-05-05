@@ -50,6 +50,8 @@ When a Qualtrics survey is brought into a MySQL database it is stored in MySQL R
 | respondents   | survey respondents with information
 | responses     | every question response for every respondent
 
+![table structure](http://www.calvin.edu/admin/csr/qualtrics/qual2db/table%20structure.png)
+
 # Installation & Configuration
 qual2db is very easy to install. It was deliberately designed to only use built-in Python modules so all you need is Python 2.7--no dependencies required.
 
