@@ -3,7 +3,7 @@ qual2db is meant to be easy install and use. It was deliberately built use using
 
 ## Requirements
 * Python 2.7 
-* A Qualtrics account with API access
+* A Qualtrics account with [API access](http://www.qualtrics.com/university/researchsuite/developer-tools/api-integration/qualtrics-rest-api/)
 * A MySQL database
 * The [Python-MySQL ODBC connector](https://dev.mysql.com/downloads/connector/python/) for Python 2.7.
 
