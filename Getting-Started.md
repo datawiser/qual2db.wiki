@@ -1,5 +1,5 @@
 # Installation & Configuration
-qual2db is meant to be easy install and use. It was deliberately built use using standard Python libraries so all you need is Python 2.7. No dependencies are required.
+qual2db is easy install and use. It was deliberately built use using standard Python libraries so all you need is Python 2.7. No dependencies are required.
 
 ## Requirements
 * Python 2.7 
