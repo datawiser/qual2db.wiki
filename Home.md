@@ -40,6 +40,7 @@ qual2db/
 ```
 #Table structure
 
+
 When a Qualtrics survey is brought into a MySQL database it is stored in MySQL RDB that has 5 related tables.
 ![table structure](http://www.calvin.edu/admin/csr/qualtrics/qual2db/table%20structure.png)
 
