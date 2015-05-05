@@ -42,8 +42,8 @@ When a Qualtrics survey is brought into a MySQL database it is stored in RDB tha
 | Table         | Description   
 | ------------- | ------------- 
 | surveys       | Information about the survey
-| blocks        | All the blocks in a survey    
-| questions     | All the questions and embedded data fields in a survey with detailed information (type, selector, e.g.)
+| blocks        | survey question blocks  
+| questions     | questions and embedded data fields with detailed information (type, selector, e.g.)
 | Version       | The API version. Leave this as the default: `2.3`.
 
 # Installation & Configuration
