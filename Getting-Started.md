@@ -1,4 +1,4 @@
-# Installation & Configuration
+# Installation
 qual2db is easy install and use. It was deliberately built using only standard Python libraries so all you need is Python 2.7. No dependencies are required.
 
 ## Requirements
@@ -7,7 +7,7 @@ qual2db is easy install and use. It was deliberately built using only standard P
 * A MySQL database
 * The [Python-MySQL ODBC connector](https://dev.mysql.com/downloads/connector/python/) for Python 2.7.
 
-## Installation 
+## Setup 
 At the moment, the best way to use qual2db is to:
 
 1. Download and unzip the source code
@@ -25,7 +25,7 @@ your workspace/
 
 ```
 
-## Configuration
+# Configuration
 Once you have downloaded and unzipped the code you must enter your credentials into the configuration file (config.ini).
 
 ###Qualtrics Credentials
