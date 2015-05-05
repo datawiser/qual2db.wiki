@@ -46,7 +46,7 @@ qual2db/
 | sqlInterface.py       | contains the sqlInterface class and all the functions related to MySQL
 | survey       | contains the survey object
 
-###Table structure
+###Database structure
 When a Qualtrics survey is brought into the MySQL database it is stored in 5 related tables.
 
 ![table structure](http://www.calvin.edu/admin/csr/qualtrics/qual2db/table%20structure.png)
