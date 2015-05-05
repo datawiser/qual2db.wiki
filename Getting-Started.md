@@ -51,4 +51,4 @@ import qual2db
 
 qual2db.sqlInterface.configure_db()
 ```
-This will create all the tables needed to store Qualtrics data. It is recommended that you designate a MySQL database for sole purpose of holding these tables.
+This will create all the tables needed to store Qualtrics data. It is recommended that you designate a MySQL database for the sole purpose of holding these tables.
