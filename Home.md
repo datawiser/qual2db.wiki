@@ -39,6 +39,7 @@ qual2db/
          survey.py
 ```
 When a Qualtrics survey is brought into a MySQL database it is stored in RDB that has 5 tables.
+
 | Table         | Description   
 | ------------- | ------------- 
 | surveys       | Information about the survey
