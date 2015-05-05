@@ -41,8 +41,8 @@ qual2db/
 When a Qualtrics survey is brought into a MySQL database it is stored in RDB that has 5 tables.
 
 | Table         | Description   
-| ------------- | ------------- 
-| surveys       | Information about the survey
+| :-------------|:------------- 
+| surveys       | information about the survey
 | blocks        | survey question blocks  
 | questions     | questions and embedded data fields with detailed information (type, selector, e.g.)
 | Version       | The API version. Leave this as the default: `2.3`.
