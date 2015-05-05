@@ -13,7 +13,7 @@ At the moment, the best way to use qual2db is to:
 1. Download and unzip the source code
 2. Write scripts in the same directory as the qual2db folder that "import" qual2db
 
-'''
+```
 your workspace/
                example_script.py
                qual2db/
@@ -23,7 +23,7 @@ your workspace/
                        sqlInterface.py
                        survey.py
 
-'''
+```
 
 ## Configuration
 Once you have downloaded and unzipped the code you must enter your credentials into the configuration file (config.ini).
