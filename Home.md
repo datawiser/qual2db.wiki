@@ -45,8 +45,10 @@ When a Qualtrics survey is brought into a MySQL database it is stored in RDB tha
 | surveys       | information about the survey
 | blocks        | survey question blocks  
 | questions     | questions and embedded data fields with detailed information (type, selector, e.g.)
-| choices       | the choices for every question
-| answer        | the answers options for matrix and side-by-side questions
+| choices       | question choices
+| answers       | answers options for matrix and side-by-side questions
+| respondents   | survey respondents with information
+| responses     | every question response for every respondent
 
 # Installation & Configuration
 qual2db is very easy to install. It was deliberately designed to only use built-in Python modules so all you need is Python 2.7--no dependencies required.
