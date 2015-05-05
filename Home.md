@@ -38,6 +38,14 @@ qual2db/
          sqlInterface.py
          survey.py
 ```
+When a Qualtrics survey is brought into a MySQL database it is stored in RDB that has 5 tables.
+| Table         | Description   
+| ------------- | ------------- 
+| surveys       | Information about the survey
+| blocks        | All the blocks in a survey    
+| questions     | All the questions and embedded data fields in a survey with detailed information (type, selector, e.g.)
+| Version       | The API version. Leave this as the default: `2.3`.
+
 # Installation & Configuration
 qual2db is very easy to install. It was deliberately designed to only use built-in Python modules so all you need is Python 2.7--no dependencies required.
 
