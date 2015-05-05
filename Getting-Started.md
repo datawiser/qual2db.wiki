@@ -1,5 +1,5 @@
 # Installation & Configuration
-qual2db is easy install and use. It was deliberately built use using standard Python libraries so all you need is Python 2.7. No dependencies are required.
+qual2db is easy install and use. It was deliberately built using only standard Python libraries so all you need is Python 2.7. No dependencies are required.
 
 ## Requirements
 * Python 2.7 
@@ -8,7 +8,10 @@ qual2db is easy install and use. It was deliberately built use using standard Py
 * The [Python-MySQL ODBC connector](https://dev.mysql.com/downloads/connector/python/) for Python 2.7.
 
 ## Installation 
-At this point the best way to use qual2db is to download the code, unzip it somewhere in your workspace and then write scripts in the same directory of the folder that import it as qual2db.
+At the moment, the best way to use qual2db is to:
+
+1. Download and unzip the source code
+2. Write scripts in the same directory as the qual2db folder that "import" qual2db
 
 ## Configuration
 Once you have downloaded and unzipped the code you must enter your credentials into the configuration file (config.ini).
