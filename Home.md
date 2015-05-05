@@ -28,7 +28,7 @@ qual2db's RDB structure allows you to create powerful stacked queries for analys
 ## How does qual2db work?
 qual2db is composed of three python objects (or classes). The [qualInterface](https://github.com/calvincsr/qual2db/wiki/qualInterace-object) and the [sqlInterface](https://github.com/calvincsr/qual2db/wiki/sqlInterace-object) communicate with the Qualtrics API and a MySQL database respectively. The [survey](https://github.com/calvincsr/qual2db/wiki/survey-object) object uses both these objects to transfer and process data between systems.
 
-#Folder structure
+###Folder structure
 ```
 qual2db/
          __init__.py
@@ -38,9 +38,8 @@ qual2db/
          sqlInterface.py
          survey.py
 ```
-#Table structure
-
-
+###Table structure
+***
 When a Qualtrics survey is brought into a MySQL database it is stored in MySQL RDB that has 5 related tables.
 ![table structure](http://www.calvin.edu/admin/csr/qualtrics/qual2db/table%20structure.png)
 
