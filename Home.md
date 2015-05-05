@@ -39,7 +39,7 @@ qual2db/
          survey.py
 ```
 # Installation & Configuration
-qual2db is very easy to install. It was deliberately designed to only use built-in Python modules so all you need is Python 2.7--no dependencies required!
+qual2db is very easy to install. It was deliberately designed to only use built-in Python modules so all you need is Python 2.7--no dependencies required.
 
 ## Requirements
 * Python 2.7 
@@ -75,4 +75,5 @@ To set up the MySQL table structure write and run a script like this:
 import qual2db
 
 qual2db.sqlInterface.configure_db()
-```    
+```
+This will create all the tables needed to store Qualtrics data. It is recommended that you designate a MySQL database for sole purpose of holding these tables.
