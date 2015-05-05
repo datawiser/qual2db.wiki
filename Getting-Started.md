@@ -14,7 +14,14 @@ At the moment, the best way to use qual2db is to:
 2. Write scripts in the same directory as the qual2db folder that "import" qual2db
 
 '''
-
+your workspace/
+               example_script.py
+               qual2db/
+                       config.ini
+                       config.py
+                       qualInterface.py
+                       sqlInterface.py
+                       survey.py
 
 '''
 
