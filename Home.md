@@ -38,6 +38,14 @@ qual2db/
          sqlInterface.py
          survey.py
 ```
+| File         | Description   
+| :-------------|:------------- 
+| config.ini      | configuration file
+| config.py        | configuration file reader  
+| qualInterface.py   | contains the qualInterface class and all the functions related to processing Qualtrics data
+| sqlInterface.py       | contains the sqlInterface class and all the functions related to MySQL
+| survey       | contains the survey object
+
 ###Table structure
 When a Qualtrics survey is brought into a MySQL database it is stored in MySQL RDB that has 5 related tables.
 
