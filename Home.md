@@ -13,15 +13,15 @@ qual2db was created by the [Center for Social Research](http://www.calvin.edu/ad
 ##Why is qual2db useful?
 There are many advantages to using a RDB for storing and managing survey data. A few of the biggest are:
 
-**A master archive**
+**>A master archive**
 
 Have a lot of survey data? qual2db lets you stop worrying about spreadsheets, SPSS files, and folder paths, because all your survey data can be stored in one place in a standard format.
 
-**Sharing data is easy** 
+**>Sharing data is easy** 
 
 Need to share data across your research team? Using qual2db's master RDB means that everyone's reporting and analysis tools can point to one raw master dataset simultaneously.
 
-**Powerful queries**
+**>Powerful queries**
 
 qual2db's RDB structure allows you to create powerful stacked queries for analysis and visualization. It is also easy to perform cross-survey analysis, since all your survey data is in the same place and the same format.
 
