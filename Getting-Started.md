@@ -24,6 +24,14 @@ your workspace/
                        survey.py
 
 ```
+###Example Script
+```python
+import qual2db
+
+s = qual2db.survey('your survey id')
+s.describe()
+
+```
 
 # Configuration
 Once you have downloaded and unzipped the code you must enter your credentials into the configuration file (config.ini).
