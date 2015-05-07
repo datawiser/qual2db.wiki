@@ -2,7 +2,7 @@
 
 # Table of Contents
 1. [Background](#background)
-2. [Limitation](#limitations)
+2. [Limitations](#limitations)
 3. [Installation & Configuration](https://github.com/calvincsr/qual2db/wiki/Getting-Started#installation--configuration)
 
 # Background
