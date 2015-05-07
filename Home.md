@@ -2,7 +2,8 @@
 
 # Table of Contents
 1. [Background](#background)
-1. [Installation & Configuration](https://github.com/calvincsr/qual2db/wiki/Getting-Started#installation--configuration)
+2. [Limitation](#limitations)
+3. [Installation & Configuration](https://github.com/calvincsr/qual2db/wiki/Getting-Started#installation--configuration)
 
 # Background
 ##What is qual2db?
@@ -60,3 +61,5 @@ When a Qualtrics survey is brought into the MySQL database it is stored in 5 rel
 | answers       | answers options for matrix and side-by-side questions
 | respondents   | survey respondents with information
 | responses     | every question response for every respondent
+
+#Limitations
