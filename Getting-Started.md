@@ -1,3 +1,9 @@
+# Known Issues
+* Group and Rank Questions
+* Choice and answer re-coding
+* Gap Analysis
+* Heat map
+
 # Installation
 qual2db is easy install and use. It was deliberately built using only standard Python libraries so all you need is Python 2.7. No dependencies are required.
 
@@ -62,8 +68,3 @@ qual2db.sqlInterface.configure_db()
 ```
 This will create all the tables needed to store Qualtrics data. It is recommended that you designate a MySQL database for the sole purpose of holding these tables.
 
-# Known Issues
-* Group and Rank Questions
-* Choice and answer re-coding
-* Gap Analysis
-* Heat map
