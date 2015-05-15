@@ -61,6 +61,3 @@ When a Qualtrics survey is brought into the MySQL database it is stored in 5 rel
 | answers       | answers options for matrix and side-by-side questions
 | respondents   | survey respondents with information
 | responses     | every question response for every respondent
-
-#Unsupported Features
-* Group and Rank Questions
