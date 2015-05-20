@@ -23,7 +23,7 @@ mysql:          0
 ```python
 s.update_sql()
 ```
-### 4. Overhaul survey schema if any questions are changed
+### 4. Overhaul survey schema if it has changed
 ```python
 s.overhaul()
 ```
