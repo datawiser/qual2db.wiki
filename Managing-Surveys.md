@@ -1,7 +1,7 @@
 ### 1. Create a new survey object
 
 ```python
-s = survey('SV_e5QCiK5iLkqs93T')
+s = survey('SV_3x6Wxona1Hnp2nz')
 ```
 
 ### 2. Get information about the survey
