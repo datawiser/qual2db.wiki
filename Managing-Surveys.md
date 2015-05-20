@@ -19,3 +19,7 @@ last refresh:   False
 qualtrics:      2
 mysql:          0
 ```
+### 3. Add survey schema and data to MySQL
+```python
+s.update_sql()
+```
