@@ -8,7 +8,7 @@ qualInterface = qual2db.qualInterface()
 
 ## Functions
 ### getSchema()
-Gets XML survey schema from Qualtrics via a URL API call and processes it into a dictionary of lists.
+Gets XML survey schema from Qualtrics via a URL API call and processes it into a dictionary of attributes and lists that will eventually makeup the MySQL schema tables (Surveys, Blocks, Questions, Choices, Answers)
 
 **input:**
 ```python
@@ -20,12 +20,12 @@ qualInterface.getSchema()
                   'owner':owner,          # The Qualtrics id of the survey owner
                   'status':status,        # The survey status (1 = active, 0 = inactive)
                   'creation':creation,    # The survey creation date
-                  'answers':alist,        # A list of answers of every question (this becomes the Answers table)
-                  'choices':clist,        # A list of choices of every question (this becomes the Choices table)
-                  'questions':qlist,      # A list of questions (this becomes the Questions table)
-                  'ED': edlist,           # A list of embedded data fields (this is appended to the Questions table)
-                  'schema':schema,        # A list of embedded data (ED) and the Questions list (questions) (this becomes the Questions table) 
-                  'blocks':blist          # A list of survey blocks (this becomes the Blocks table)
+                  'answers':alist,        # List of answers (Answers table)
+                  'choices':clist,        # List of choices (Choices table)
+                  'questions':qlist,      # List of questions (Questions table)
+                  'ED': edlist,           # List of embedded data fields
+                  'schema':schema,        # List of embedded data and questions (Questions table)
+                  'blocks':blist          # List of survey blocks (Blocks table)
                          }
 ```
 Parameter     | Description
