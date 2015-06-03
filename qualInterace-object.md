@@ -18,5 +18,17 @@ survey_object | A pre-created survey object. (required)
 startdate     | The earliest response date to include. (optional)
 enddate       | The latest response date to include. (optional)
 respondent    | A qualtrics respondent id. If specified, only data for this respondent are returned. (optional)
+limit         | Limits the number respondents' data returned (optional)
+debug         | Exposes the API URL call sent to Qualtrics to access the raw XML data
 
-
+### getSchema()
+Gets XML survey schema from Qualtrics via a URL API call.
+```python
+qualInterface.getSchema()
+```
+Parameter     | Description
+------------- | -------------
+survey_object | A pre-created survey object. (required)
+startdate     | The earliest response date to include. (optional)
+enddate       | The latest response date to include. (optional)
+respondent    | A qualtrics respondent id. If specified, only data for this respondent are returned. (optional)
