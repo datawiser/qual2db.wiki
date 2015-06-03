@@ -16,7 +16,17 @@ qualInterface.getSchema()
 ```
 **output:**
 ```python
-qualInterface.getSchema()
+ survey_schema = {'name':name,            # The given name of the survey
+                  'owner':owner,          # The Qualtrics id of the survey owner
+                  'status':status,        # The survey status (1 = active, 0 = inactive)
+                  'creation':creation,    # The survey creation date
+                  'answers':alist,        # A list of answers of every question (this becomes the Answers table)
+                  'choices':clist,        # A list of choices of every question (this becomes the Choices table)
+                  'questions':qlist,      # A list of questions (this becomes the Questions table)
+                  'ED': edlist,           # A list of embedded data fields (this is appended to the Questions table)
+                  'schema':schema,        # A list of embedded data (ED) and the Questions list (questions) (this becomes the Questions table) 
+                  'blocks':blist          # A list of survey blocks (this becomes the Blocks table)
+                         }
 ```
 Parameter     | Description
 ------------- | -------------
