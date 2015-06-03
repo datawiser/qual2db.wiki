@@ -16,7 +16,7 @@ There are many advantages to using a RDB for storing and managing Qualtrics surv
 
 **A master archive**
 
-Have a lot of survey data? qual2db lets you stop worrying about spreadsheets, SPSS files, and folder paths, because all your survey data can be stored in one place in a standard format.
+Have a lot of survey data? qual2db lets you stop worrying about spreadsheets, SPSS files, and folder paths, because all your survey data can be stored in one place in a standard format that includes metadata.
 
 **Sharing data is easy** 
 
