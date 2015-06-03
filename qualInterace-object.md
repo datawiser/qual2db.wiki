@@ -9,7 +9,8 @@ qualInterface = qual2db.qualInterface()
 ## Functions
 ### getSchema()
 Gets XML survey schema from Qualtrics via a URL API call and processes it into a dictionary of lists.
-**input**
+
+**input:**
 ```python
 qualInterface.getSchema()
 ```
