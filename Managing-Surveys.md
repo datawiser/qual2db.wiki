@@ -23,7 +23,14 @@ mysql:          0
 ```python
 s.update_sql()
 ```
-### 4. Overhaul survey schema if it has changed
+
+### 4. Clear out and reload survey data
+```python
+s.clear_data()
+s.update_sql()
+```
+
+### 5. Overhaul survey schema if it has changed
 ```python
 s.overhaul()
 ```
