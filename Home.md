@@ -16,18 +16,18 @@ There are many advantages to using a RDB for storing and managing Qualtrics surv
 
 **A master archive**
 
-Have a lot of survey data? qual2db lets you stop worrying about spreadsheets, SPSS files, and folder paths, because all your survey data can be stored in one place in a standard format that includes metadata.
+Have a lot of survey data? qual2db lets you stop worrying about spreadsheets, SPSS files, and folder paths, because all your survey data can be stored in one place in a standard format that includes useful metadata.
 
 **Sharing data is easy** 
 
-Need to share data across your research team? Using qual2db's master RDB means that everyone's reporting and analysis tools can point to one raw master dataset simultaneously.
+Need to share data across your research team? Using qual2db's master RDB means that everyone's reporting and analysis tools can point to one raw master MySQL dataset simultaneously.
 
 **Powerful queries**
 
 qual2db's RDB structure allows you to create powerful stacked queries for analysis and visualization. It is also easy to perform cross-survey analysis, since all your survey data is in the same place and the same format.
 
 ## How does qual2db work?
-qual2db is composed of three python objects (or classes). The [qualInterface](https://github.com/calvincsr/qual2db/wiki/qualInterace-object) and the [sqlInterface](https://github.com/calvincsr/qual2db/wiki/sqlInterace-object) communicate with the Qualtrics API and a MySQL database respectively. The [survey](https://github.com/calvincsr/qual2db/wiki/survey-object) object uses both these objects to transfer and process data between systems.
+qual2db is composed of three python objects (classes). The [qualInterface](https://github.com/calvincsr/qual2db/wiki/qualInterace-object) and the [sqlInterface](https://github.com/calvincsr/qual2db/wiki/sqlInterace-object) communicate with the Qualtrics API and a MySQL database respectively. The [survey](https://github.com/calvincsr/qual2db/wiki/survey-object) object uses both these objects to transfer and process data between systems.
 
 ###Folder structure
 ```
