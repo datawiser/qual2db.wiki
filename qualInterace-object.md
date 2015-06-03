@@ -14,7 +14,7 @@ Gets XML survey schema from Qualtrics via a URL API call and processes it into a
 ```python
 qualInterface.getSchema()
 ```
-**output**
+**output:**
 ```python
 qualInterface.getSchema()
 ```
