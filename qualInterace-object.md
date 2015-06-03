@@ -7,7 +7,7 @@ qualInterface = qual2db.qualInterface()
 ```
 
 ## Functions
-### getSchema()
+### getSchema(qid,sqlid=None,debug=False)
 Gets XML survey schema from Qualtrics via a URL API call and processes it into a dictionary of attributes and lists that will eventually makeup the MySQL schema tables (Surveys, Blocks, Questions, Choices, Answers)
 
 **input:**
