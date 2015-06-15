@@ -1,8 +1,14 @@
 # Known Issues
-* Group and Rank Questions
-* Choice and answer re-coding
+##Question types
+At this point qual2db can handle most, but not all, Qualtrics question types. If qual2db encounters a question type it does not understand it will make a best guess. If it fails to interpret the response data for the unexpected question type the update process will be terminated.
+
+Known issues are:
 * Gap Analysis
 * Heat map
+* Group and Rank Questions
+
+##Choice and Answer Re-coding
+qual2db cannot process surveys that have choice and answer re-coding. Make sure to disable all question re-coding options before trying to add a survey to MySQL.
 
 # Installation
 qual2db is easy install and use. It was deliberately built using only standard Python libraries so all you need is Python 2.7. No dependencies are required.
