@@ -1,5 +1,3 @@
-[_insert logo here_]
-
 # Table of Contents
 1. [Background](#background)
 2. [Supported Features](#supported-features)
