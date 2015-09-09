@@ -35,6 +35,10 @@ qual2db/
          qualInterface.py
          sqlInterface.py
          survey.py
+         main.py
+         setup.py
+         thegui.py
+         ToolTip.py
 ```
 | File         | Description   
 | :-------------|:------------- 
