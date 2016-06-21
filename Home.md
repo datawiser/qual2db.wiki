@@ -1,3 +1,5 @@
+![qual2db logo](http://www.calvin.edu/admin/csr/weblog/images/Post%20Images/qual2db%20logo.png)
+
 # Table of Contents
 1. [Background](#background)
 2. [Installation & Configuration](https://github.com/calvincsr/qual2db/wiki/Getting-Started#installation)
