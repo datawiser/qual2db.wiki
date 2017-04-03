@@ -56,7 +56,7 @@ qual2db/
 ###Database structure
 When a Qualtrics survey is brought into the MySQL database it is stored in 5 related tables.
 
-![table structure](http://www.calvin.edu/admin/csr/qualtrics/qual2db/table%20structure.png)
+![table structure](http://calvin.edu/table+structure.png)
 
 | Table         | Description   
 | :-------------|:------------- 
