@@ -1,4 +1,4 @@
-![qual2db logo](http://www.calvin.edu/admin/csr/weblog/images/Post%20Images/qual2db%20logo.png)
+![qual2db logo](https://calvin.edu/qual2db+logo.png)
 
 # Table of Contents
 1. [Background](#background)
