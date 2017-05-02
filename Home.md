@@ -1,4 +1,4 @@
-![qual2db logo](https://calvin.edu/qual2db+logo.png)
+![qual2db logo](https://calvin.edu/centers-institutes/center-for-social-research/images/qual2db+logo.png)
 
 # Table of Contents
 1. [Background](#background)
@@ -56,7 +56,7 @@ qual2db/
 ###Database structure
 When a Qualtrics survey is brought into the MySQL database it is stored in 5 related tables.
 
-![table structure](http://calvin.edu/table+structure.png)
+![table structure](http://calvin.edu/centers-institutes/center-for-social-research/images/table+structure.png?language_id=1)
 
 | Table         | Description   
 | :-------------|:------------- 
