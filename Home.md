@@ -1,4 +1,4 @@
-![qual2db logo](https://calvin.edu/centers-institutes/center-for-social-research/images/qual2db+logo.png)
+![qual2db logo](https://calvin.edu/centers-institutes/center-for-social-research/images/qual2db+3+logo.png)
 
 # Table of Contents
 1. [Background](#background)
